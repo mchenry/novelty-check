@@ -1,0 +1,5 @@
+# macOS clutter
+.DS_Store
+
+# Your own documents and results: unpublished ideas stay out of git
+private/
