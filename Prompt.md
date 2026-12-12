@@ -40,6 +40,14 @@ Use one of these verdicts: Already done / Largely done / Partly done / Appears n
 - Tell me what to look for in the results.
 - If I paste in or attach exported results from those searches, repeat Steps 4 and 5 with them included.
 
+### Step 7: Save the assessment
+- When the review is done, save the full assessment (Steps 1–6 and the closing reminder) as a Markdown file in the `private/` folder next to this prompt (create the folder if it doesn't exist; git ignores it, so unpublished ideas are never committed). Creating this one new file is allowed, even if you were told not to change files here; don't change any other file.
+- Name it `Novelty Review - <short title of my document>.md`. If a file with that name already exists, add the date (YYYY-MM-DD) to the name instead of overwriting it.
+- Start the file with the document's title, the date, and a line marking it confidential.
+- Keep the citations, links and "UNVERIFIED" labels exactly as in the chat.
+- If you later repeat Steps 4 and 5 with my search results, update the file and say what changed.
+- Tell me the file's path. Don't commit, upload or share it.
+
 ## Rules
 - Be skeptical. Assume prior work probably exists and search hard for it before calling anything new. "I found nothing" doesn't mean "nothing exists": say so.
 - Separate what you found from what you are inferring.
